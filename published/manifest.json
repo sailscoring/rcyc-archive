@@ -1,0 +1,80 @@
+{
+  "publications": {
+    "3b942ce2-9847-4cec-b36e-16480484c55d": {
+      "asPublished": false,
+      "contentHash": "622abe83a6f3556e91b30f31433f5410dcb43f456ee3246dc89bff5fdf76b544",
+      "dataFile": "2026/brown-brown-rcyc-winter-league-2026.sailscoring.json",
+      "name": "Brown & Brown RCYC Winter League 2026",
+      "pages": [
+        "2026/brown-brown-rcyc-winter-league-2026/spin-irc.html",
+        "2026/brown-brown-rcyc-winter-league-2026/non-spin-irc.html",
+        "2026/brown-brown-rcyc-winter-league-2026/spin-echo.html",
+        "2026/brown-brown-rcyc-winter-league-2026/non-spin-echo.html",
+        "2026/brown-brown-rcyc-winter-league-2026/spin-orc-trial-results.html",
+        "2026/brown-brown-rcyc-winter-league-2026/non-spin-orc-trial-results.html",
+        "2026/brown-brown-rcyc-winter-league-2026/icra-non-spin-irc.html",
+        "2026/brown-brown-rcyc-winter-league-2026/icra-non-spin-echo.html",
+        "2026/brown-brown-rcyc-winter-league-2026/entries.html"
+      ],
+      "publishedAt": "2026-12-12T13:33:05.431Z",
+      "seriesId": "ef138e02-dd6c-415d-9181-1c8a40e1fc31",
+      "slug": "2026",
+      "status": "published"
+    },
+    "987aa1df-ad08-4de7-85f6-8fc1d47d9caf": {
+      "asPublished": false,
+      "contentHash": "77705788d03bdad0f4ef1051a4aab1d1f8b97c246b4434ef8eb0177bf4420065",
+      "dataFile": "2026/2026-rcyc-dinghy-frostbites.sailscoring.json",
+      "name": "2026 RCYC Dinghy Frostbites",
+      "pages": [
+        "2026/frostbites/class-2-py-rating-1218-or-more.html",
+        "2026/frostbites/class-1-py-rating-below-1218.html",
+        "2026/frostbites/prizes.html",
+        "2026/frostbites/entries.html",
+        "2026/frostbites/schedule.html"
+      ],
+      "publishedAt": "2026-12-15T15:45:51.030Z",
+      "seriesId": "45f63f21-a976-40d9-9728-a7de1dd61143",
+      "slug": "2026",
+      "status": "published"
+    },
+    "bb1974ba-51ae-44cb-8865-850a9ace1b30": {
+      "asPublished": false,
+      "contentHash": "8f6cebe70ca7a25974d20bc4fc7e27752d8470ec99e91b9c9c6e7db89afa3bcf",
+      "dataFile": "2026/rcyc-autumn-league.sailscoring.json",
+      "name": "RCYC Autumn League",
+      "pages": [
+        "2026/rcyc-autumn-league/spin-1-irc-icra.html",
+        "2026/rcyc-autumn-league/spin-1-echo-icra.html",
+        "2026/rcyc-autumn-league/spin-1-orc-trial-results-icra.html",
+        "2026/rcyc-autumn-league/spin-2-irc-icra.html",
+        "2026/rcyc-autumn-league/spin-2-echo-icra.html",
+        "2026/rcyc-autumn-league/spin-2-orc-trial-results-icra.html",
+        "2026/rcyc-autumn-league/spin-3-irc.html",
+        "2026/rcyc-autumn-league/spin-3-echo.html",
+        "2026/rcyc-autumn-league/spin-3-orc-trial-results.html",
+        "2026/rcyc-autumn-league/non-spin-1-irc.html",
+        "2026/rcyc-autumn-league/non-spin-1-echo.html",
+        "2026/rcyc-autumn-league/non-spin-1-orc-trial-results.html",
+        "2026/rcyc-autumn-league/non-spin-2-irc.html",
+        "2026/rcyc-autumn-league/non-spin-2-echo.html",
+        "2026/rcyc-autumn-league/non-spin-2-orc-trial-results.html",
+        "2026/rcyc-autumn-league/spin-1-irc.html",
+        "2026/rcyc-autumn-league/spin-1-echo.html",
+        "2026/rcyc-autumn-league/spin-1-orc-trial-results.html",
+        "2026/rcyc-autumn-league/spin-2-irc.html",
+        "2026/rcyc-autumn-league/spin-2-echo.html",
+        "2026/rcyc-autumn-league/spin-2-orc-trial-results.html",
+        "2026/rcyc-autumn-league/etchells-irish-nationals-2026.html",
+        "2026/rcyc-autumn-league/entries.html",
+        "2026/rcyc-autumn-league/schedule.html"
+      ],
+      "publishedAt": "2026-11-23T15:49:12.174Z",
+      "seriesId": "b7b29d99-f4bc-4d63-8de8-cdd5dede9b24",
+      "slug": "2026",
+      "status": "published"
+    }
+  },
+  "version": 1,
+  "workspace": "rcyc"
+}
